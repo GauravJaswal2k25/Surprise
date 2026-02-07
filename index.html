@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Khushi 💖</title>
+
+  <!-- MOBILE READY -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts Background -->
+<div class="hearts"></div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="love-song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="card" id="page1">
+  <h1>Hey Dr.Khushi 💕</h1>
+  <p>I made something special just for you…</p>
+  <button onclick="nextPage()">Click here 👀</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card hidden" id="page2">
+  <h1>💌 From My Heart</h1>
+  <p class="letter">
+    Khushi,<br><br>
+    Loving you feels like home.  
+    In your smile, I find peace,  
+    and in your presence, happiness 💖  
+    <br><br>
+    This little website is my way of saying —  
+    you mean the world to me 🌍
+  </p>
+  <button onclick="nextPage()">Next 💫</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="card hidden" id="page3">
+  <h1>Will you be my valentine? 😳</h1>
+  <div class="buttons">
+    <button onclick="nextPage()">Yes 💖</button>
+    <button id="noBtn" ontouchstart="moveButton()" onmouseover="moveButton()">No 🙃</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="card hidden" id="page4">
+  <h1>💘 Do you Love me? 💘</h1>
+  <button class="final" onclick="nextPage()">YESSS 🥰</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="card hidden" id="page5">
+  <h1>THANK YOU 💖</h1>
+  <img src="cat_gif.gif" class="love-gif" alt="Cute Love">
+  <p>You just made me the Happiest person 🥹💘</p>
+  <p>I love you so much, my babyy 🌸</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
